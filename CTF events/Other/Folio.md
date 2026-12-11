@@ -1,6 +1,6 @@
 # Folio Write-up
 
-### SQL Injection
+## SQL Injection
 
 **Severity:** Critical
 
@@ -12,9 +12,27 @@
 
 <img width="1488" height="835" alt="image" src="https://github.com/user-attachments/assets/db2fd4ce-9542-443f-b61c-328a9c552789" />
 
-### Cross-tenant IDOR
+## Cross-tenant IDOR
 
 **Severity:** Critical
 
 **Endpoint:** `clients/views.py`, `documents/views.py` (`GET/PATCH/DELETE /api/clients/<id>/`, `GET /api/documents/<id>/`, `GET /api/documents/<id>/download/`, `/clients/<id>/`, `/documents/<id>/download/`)
+
+## Broken Function-Level Authorization
+
+**Severity:** High
+
+**Endpoint:** `accounts/views.py` (`GET/POST /api/admin/users/`, `GET /api/audit/`)
+
+No role verification in  - `/api/admin/users/` 
+
+Data leak from a tenant; we are receiving information about other accounts
+
+## SSRF
+
+**Severity:** Critical
+
+**Endpoint:** `POST /api/documents/import/` (`api_document_import`) 
+
+Server accepts `url` without validation and makes a server-side request to `127.0.0.1:8000`, returning a response fragment to `preview`
 
