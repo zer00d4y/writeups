@@ -36,3 +36,9 @@ Data leak from a tenant; we are receiving information about other accounts
 
 Server accepts `url` without validation and makes a server-side request to `127.0.0.1:8000`, returning a response fragment to `preview`
 
+## Security Misconfiguration / Information Disclosure (A05:2021 / A02)
+
+**Endpoint:** `folio/settings.py`, `accounts/views.py` (`GET /api/debug/boom/`)
+
+<img width="1868" height="751" alt="image" src="https://github.com/user-attachments/assets/b635292b-cbc6-44cd-9abe-e8b0b1341e39" />
+
