@@ -42,3 +42,15 @@ Server accepts `url` without validation and makes a server-side request to `127.
 
 <img width="1868" height="751" alt="image" src="https://github.com/user-attachments/assets/b635292b-cbc6-44cd-9abe-e8b0b1341e39" />
 
+## Mass Assignment
+
+**Severity:** Critical
+
+**Endpoint:** 
+
+`accounts/serializers.py` (`MeSerializer`, route `PATCH /api/auth/me/`) and `accounts/forms.py` (`ProfileForm`, route `POST /profile/`)
+
+When sending a `POST` request to `/profile/` with `role=admin` (or a `PATCH` request to `/api/auth/me/` with a body of `{“role”: ‘admin’}`), the current user's role is successfully elevated to “`admin`,” as confirmed by a subsequent profile request (`GET /api/auth/me/`).
+
+<img width="1868" height="624" alt="image" src="https://github.com/user-attachments/assets/a3deba9b-e913-49df-b114-eacffabb6cdc" />
+
