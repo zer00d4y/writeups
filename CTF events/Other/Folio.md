@@ -54,3 +54,7 @@ When sending a `POST` request to `/profile/` with `role=admin` (or a `PATCH` req
 
 <img width="1868" height="624" alt="image" src="https://github.com/user-attachments/assets/a3deba9b-e913-49df-b114-eacffabb6cdc" />
 
+## Reset token leak
+
+**Endpoint:** `app/accounts/views.py` (`api_password_reset`, `password_reset_page`)
+
