@@ -18,6 +18,8 @@
 
 **Endpoint:** `clients/views.py`, `documents/views.py` (`GET/PATCH/DELETE /api/clients/<id>/`, `GET /api/documents/<id>/`, `GET /api/documents/<id>/download/`, `/clients/<id>/`, `/documents/<id>/download/`)
 
+<img width="1494" height="751" alt="image" src="https://github.com/user-attachments/assets/6a86d811-d007-4e74-b245-c679df5957cb" />
+
 ## Broken Function-Level Authorization
 
 **Severity:** High
