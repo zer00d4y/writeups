@@ -30,6 +30,8 @@ No role verification in  - `/api/admin/users/`
 
 Data leak from a tenant; we are receiving information about other accounts
 
+<img width="1497" height="758" alt="image" src="https://github.com/user-attachments/assets/5504c46a-0e97-4686-8ed1-ca01c70f1175" />
+
 ## SSRF
 
 **Severity:** Critical
