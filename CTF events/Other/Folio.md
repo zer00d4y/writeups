@@ -64,3 +64,8 @@ When sending a `POST` request to `/profile/` with `role=admin` (or a `PATCH` req
 
 **Endpoint:** `app/accounts/views.py` (`api_password_reset`, `password_reset_page`)
 
+## Sensitive Data Exposure
+
+Passing the Partner API Key in the query string
+
+**Endpoint:** `partners/views.py` (`partner_clients`, `GET` `/api/partners/clients/`)
